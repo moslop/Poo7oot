@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="منصة GHU Student الأكاديمية لطلبة جامعة غرداية — حساب المعدل السداسي، تحليل نقاط القوة والضعف، الرسوم البيانية التفاعلية، وتصدير تقارير PDF." />
+  <title>GHU Student — حاسبة المعدل السداسي | جامعة غرداية</title>
+  <link rel="icon" type="image/png" href="assets/logo-ghardaia.png" />
+
+  <!-- Professional Arabic Typography: Cairo (Display) + IBM Plex Sans Arabic (UI & Data) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========================================================================
+       VIEW 1: WELCOME / LANDING PAGE (الصفحة الرئيسية الترحيبية)
+       ======================================================================== -->
+  <div id="view-landing" class="landing-view" data-view="landing">
+
+    <!-- Editorial Sticky Header -->
+    <header class="landing-header" id="landing-header">
+      <div class="container landing-header-inner">
+        <a href="#home" class="brand-lockup" data-action="go-home" aria-label="GHU Student - جامعة غرداية">
+          <span class="logo-medallion logo-medallion-sm">
+            <img src="assets/logo-ghardaia.png" alt="شعار جامعة غرداية" class="uni-logo" />
+          </span>
+          <span class="brand-text">
+            <span class="brand-uni">جامعة غرداية</span>
+            <span class="brand-platform">GHU Student</span>
+          </span>
+        </a>
+
+        <nav class="landing-nav" aria-label="روابط الصفحة الرئيسية">
+          <a href="#landing-services" class="landing-nav-link">الخدمات</a>
+          <a href="#landing-formula" class="landing-nav-link">طريقة الحساب</a>
+          <a href="#landing-privacy" class="landing-nav-link">الخصوصية</a>
+        </nav>
+
+        <div class="landing-header-actions">
+          <button type="button" class="btn btn-primary btn-sm" data-action="open-dashboard">
+            لوحة التحكم
+            <svg viewBox="0 0 24 24" class="icon icon-flip-rtl" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Asymmetric Editorial Hero -->
+      <section class="hero-section">
+        <div class="hero-ambient hero-ambient-1" aria-hidden="true"></div>
+        <div class="hero-ambient hero-ambient-2" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <!-- Copy Column -->
+          <div class="hero-copy">
+            <div class="hero-eyebrow reveal-item">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              مرحباً بك في منصتك الأكاديمية
+            </div>
+
+            <h1 class="hero-title reveal-item">
+              تابع تقدمك الدراسي
+              <span class="hero-title-accent">واصنع تفوقك.</span>
+            </h1>
+
+            <p class="hero-description reveal-item">
+              منصة جامعية متكاملة صُممت بعناية لطلبة جامعة غرداية، تمنحك حساباً دقيقاً للمعدل السداسي، وتحليلاً ذكياً لنقاط القوة والضعف، ورسوماً بيانية تفاعلية تساعدك على توجيه وقت مراجعتك نحو المقاييس الأكثر تأثيراً.
+            </p>
+
+            <div class="hero-actions reveal-item">
+              <button type="button" class="btn btn-primary btn-lg" data-action="open-dashboard">
+                ابدأ الآن
+                <svg viewBox="0 0 24 24" class="icon icon-flip-rtl" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" class="btn btn-secondary btn-lg" data-action="load-demo-and-enter">
+                معاينة بمثال تجريبي
+              </button>
+            </div>
+
+            <ul class="hero-trust-list reveal-item">
+              <li>
+                <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                حساب فوري بدقة منزلتين عشريتين
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                حفظ تلقائي محلي دون تسجيل
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                تصدير تقارير PDF وJSON
+              </li>
+            </ul>
+          </div>
+
+          <!-- Overlapping Editorial Collage -->
+          <div class="hero-visual reveal-item" aria-label="معاينة المنصة الأكاديمية لجامعة غرداية">
+            <div class="hero-arch-card">
+              <div class="hero-arch-pattern" aria-hidden="true"></div>
+              <div class="hero-emblem-wrap">
+                <span class="logo-medallion logo-medallion-hero">
+                  <img src="assets/logo-ghardaia.png" alt="الشعار الرسمي لجامعة غرداية" class="uni-logo" />
+                </span>
+                <div class="hero-emblem-meta">
+                  <strong>جامعة غرداية</strong>
+                  <span>University of Ghardaia</span>
+                </div>
+              </div>
+              <div class="hero-arch-caption">
+                <span class="arch-caption-label">المعادلة المعتمدة لكل مقياس</span>
+                <div class="arch-formula" dir="ltr">
+                  (TD × 0.40) + (Exam × 0.60)
+                </div>
+              </div>
+            </div>
+
+            <!-- Overlapping Ivory Snapshot Card (live user data or clean empty state) -->
+            <div class="hero-float-card hero-float-gpa">
+              <div class="float-card-head">
+                <span class="float-card-label">معدلك السداسي الحالي</span>
+                <span class="status-pill status-pill-sage" id="landing-gpa-pill">جاهز للإدخال</span>
+              </div>
+              <div class="float-card-value">
+                <strong id="landing-gpa-value">--.--</strong>
+                <span>/ 20</span>
+              </div>
+              <div class="float-progress-track">
+                <div class="float-progress-fill" id="landing-gpa-bar" style="width: 0%"></div>
+              </div>
+              <p class="float-card-note" id="landing-gpa-note">لا تُحتسب العلامات الناقصة كصفر مطلقاً.</p>
+            </div>
+
+            <!-- Overlapping Sand Pill -->
+            <div class="hero-float-card hero-float-tag">
+              <span class="float-tag-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="icon-sm"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>خصوصية محلية 100%</strong>
+                <span>بياناتك محفوظة في جهازك فقط</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Bento Grid -->
+      <section class="landing-section" id="landing-services">
+        <div class="container">
+          <div class="section-intro">
+            <span class="section-kicker">الخدمات الأكاديمية</span>
+            <h2 class="section-title">كل ما تحتاجه لتخطيط سداسي متميز</h2>
+            <p class="section-subtitle">
+              أدوات دقيقة وواجهة هادئة خالية من التعقيد، لتبقى الأولوية لفهم مستواك الحقيقي واتخاذ قرارات مراجعة أذكى.
+            </p>
+          </div>
+
+          <div class="services-bento">
+            <article class="service-card service-card-featured">
+              <div class="service-icon service-icon-dark">
+                <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 7h8M8 12h2m4 0h2M8 16h2m4 0h2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>إدارة المقاييس وحساب دقيق</h3>
+              <p>أضف مقاييسك ومعاملاتها وعلامات TD والامتحان مع تعديل مباشر داخل الجدول، وحساب فوري مرجح بالمعاملات مع حماية كاملة ضد الأخطاء والقيم الناقصة.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M3 3v18h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M7 15v-4m5 4V8m5 7v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <h3>رسوم بيانية تفاعلية</h3>
+              <p>أربعة مخططات تتحدث تلقائياً مع كل علامة: المعدلات، توزيع النجاح، منحنى المستوى، ووزن المعاملات وتأثيرها.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>تحليل نقاط القوة والضعف</h3>
+              <p>تحديد تلقائي لأفضل وأضعف مقياس، المقاييس الأعلى تأثيراً، وترتيب شامل من الأعلى إلى الأدنى.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V18h6v-1.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 21h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>توصيات دراسية ومحاكي هدف</h3>
+              <p>نصائح عملية مبنية على نتائجك الفعلية، مع أداة لحساب العلامة المطلوبة في الامتحان لضمان النجاح أو بلوغ هدفك.</p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 2v6h6M8 13h8M8 17h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>تقارير PDF رسمية ونسخ JSON</h3>
+              <p>تصدير كشف نتائج أنيق يتضمن شعار جامعة غرداية وتفاصيلك، بالإضافة إلى النسخ الاحتياطي والاستعادة بصيغة JSON.</p>
+            </article>
+
+            <article class="service-card service-card-sand" id="landing-privacy">
+              <div class="service-icon service-icon-sand">
+                <svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V7a4 4 0 0 1 8 0v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>حفظ تلقائي دون خادم</h3>
+              <p>تعمل المنصة بالكامل داخل متصفحك باستخدام LocalStorage؛ علاماتك تبقى محفوظة حتى بعد إغلاق الصفحة ولا تغادر جهازك أبداً.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Methodology / Formula Split Band -->
+      <section class="landing-section landing-section-alt" id="landing-formula">
+        <div class="container">
+          <div class="formula-showcase">
+            <div class="formula-showcase-info">
+              <span class="section-kicker section-kicker-light">منهجية الحساب المعتمدة</span>
+              <h2>شفافية رياضية كاملة دون أخطاء تقديرية</h2>
+              <p>
+                يتم التعامل مع العلامات الفارغة بوصفها «غير مكتملة» ولا تُحوّل إلى صفر، بحيث يعكس معدلك المؤقت مستواك الحقيقي في المقاييس المكتملة فقط حتى تُكمل بقية العلامات.
+              </p>
+              <button type="button" class="btn btn-ivory" data-action="open-dashboard">
+                انتقل إلى لوحة التحكم
+                <svg viewBox="0 0 24 24" class="icon icon-flip-rtl" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+
+            <div class="formula-cards-stack">
+              <div class="formula-step-card">
+                <span class="formula-step-num">01</span>
+                <div>
+                  <h3>معدل المقياس الواحد</h3>
+                  <div class="formula-pill-eq">معدل المقياس = (علامة TD × 0.4) + (علامة الامتحان × 0.6)</div>
+                  <p>مجال العلامات الصحيح من 0 إلى 20 مع دعم الكسور العشرية.</p>
+                </div>
+              </div>
+              <div class="formula-step-card">
+                <span class="formula-step-num">02</span>
+                <div>
+                  <h3>المعدل السداسي المرجح</h3>
+                  <div class="formula-pill-eq">المعدل السداسي = ∑ (معدل كل مقياس × معامله) ÷ ∑ المعاملات</div>
+                  <p>تُعرض النتيجة بدقة منزلتين عشريتين مع التقدير العام وحالة النجاح (≥ 10/20).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Landing Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-medallion logo-medallion-sm">
+            <img src="assets/logo-ghardaia.png" alt="شعار جامعة غرداية" class="uni-logo" />
+          </span>
+          <div>
+            <strong>GHU Student — جامعة غرداية</strong>
+            <p>منصة شخصية مساعدة لطلبة الجامعة لحساب المعدلات وتحليل الأداء الأكاديمي.</p>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#landing-services">الخدمات</a>
+          <a href="#landing-formula">طريقة الحساب</a>
+          <button type="button" class="footer-link-btn" data-action="open-dashboard">لوحة التحكم</button>
+        </div>
+
+        <div class="footer-author-bar">
+          <p class="footer-copyright">
+            © 2026 <strong>كل الحقوق محفوظة لدى مصطفى ريغي</strong> · <span>Mustapha Righi</span>
+          </p>
+          <a href="https://www.instagram.com/righi_001?lqvp=aDBteWdqOGx0MzB1" target="_blank" rel="noopener noreferrer" class="footer-ig-link" aria-label="حساب إنستغرام مصطفى ريغي">
+            <svg viewBox="0 0 24 24" class="icon-xs" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+            <span dir="ltr">@righi_001</span>
+          </a>
+        </div>
+
+        <p class="footer-note">
+          أداة إرشادية مستقلة لا تغني عن كشوف النقاط الرسمية الصادرة عن إدارة جامعة غرداية.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ========================================================================
+       VIEW 2: ACADEMIC DASHBOARD (لوحة التحكم الأكاديمية)
+       ======================================================================== -->
+  <div id="view-dashboard" class="dashboard-view" data-view="dashboard" hidden>
+    <div class="sidebar-backdrop" id="sidebar-backdrop" data-action="close-sidebar"></div>
+
+    <!-- Elegant Sticky RTL Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="القائمة الجانبية">
+      <div class="sidebar-brand">
+        <span class="logo-medallion logo-medallion-md">
+          <img src="assets/logo-ghardaia.png" alt="شعار جامعة غرداية" class="uni-logo" />
+        </span>
+        <div class="sidebar-brand-text">
+          <strong>GHU Student</strong>
+          <span>جامعة غرداية</span>
+        </div>
+        <button type="button" class="icon-btn sidebar-close-btn" data-action="close-sidebar" aria-label="إغلاق القائمة">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <!-- Student Profile Micro-card -->
+      <button type="button" class="sidebar-profile-card" data-action="open-profile-modal">
+        <span class="profile-avatar" id="sidebar-avatar">ط</span>
+        <span class="profile-meta">
+          <strong id="sidebar-student-name">إعداد ملف الطالب</strong>
+          <small id="sidebar-student-sub">أضف تخصصك لتقرير PDF</small>
+        </span>
+        <svg viewBox="0 0 24 24" class="icon-xs profile-edit-icon" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <!-- Sidebar Primary CTA -->
+      <button type="button" class="btn btn-primary btn-block sidebar-add-btn" data-action="open-add-module">
+        <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        إضافة مقياس جديد
+      </button>
+
+      <nav class="sidebar-nav" aria-label="أقسام لوحة التحكم">
+        <span class="sidebar-nav-label">أقسام المنصة</span>
+        <a href="#sec-overview" class="sidebar-link active" data-section="sec-overview">
+          <svg viewBox="0 0 24 24" class="icon-sm"><rect x="3" y="3" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="3" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="14" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="14" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          لوحة الأداء
+        </a>
+        <a href="#sec-modules" class="sidebar-link" data-section="sec-modules">
+          <svg viewBox="0 0 24 24" class="icon-sm"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M9 10v10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          المقاييس والعلامات
+          <span class="sidebar-count" id="sidebar-module-count">0</span>
+        </a>
+        <a href="#sec-charts" class="sidebar-link" data-section="sec-charts">
+          <svg viewBox="0 0 24 24" class="icon-sm"><path d="M3 3v18h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M7 15v-5m5 5V7m5 8v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          الرسوم البيانية
+        </a>
+        <a href="#sec-analysis" class="sidebar-link" data-section="sec-analysis">
+          <svg viewBox="0 0 24 24" class="icon-sm"><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V18h6v-1.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 21h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          التحليل والتوصيات
+        </a>
+        <a href="#sec-simulator" class="sidebar-link" data-section="sec-simulator">
+          <svg viewBox="0 0 24 24" class="icon-sm"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+          محاكي الهدف
+        </a>
+        <a href="#sec-data" class="sidebar-link" data-section="sec-data">
+          <svg viewBox="0 0 24 24" class="icon-sm"><ellipse cx="12" cy="5" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          البيانات والتقارير
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="autosave-indicator" id="autosave-indicator">
+          <span class="autosave-dot" aria-hidden="true"></span>
+          <span id="autosave-text">الحفظ التلقائي مفعّل</span>
+        </div>
+        <button type="button" class="sidebar-home-btn" data-action="go-home">
+          <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="m3 11 9-8 9 8v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          العودة إلى الصفحة الرئيسية
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Dashboard Column -->
+    <div class="dashboard-main">
+
+      <!-- Top Bar -->
+      <header class="dash-topbar">
+        <div class="dash-topbar-start">
+          <button type="button" class="icon-btn menu-toggle-btn" data-action="open-sidebar" aria-label="فتح القائمة الجانبية">
+            <svg viewBox="0 0 24 24" class="icon"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+
+          <div class="topbar-uni-mobile">
+            <span class="logo-medallion logo-medallion-xs">
+              <img src="assets/logo-ghardaia.png" alt="شعار جامعة غرداية" class="uni-logo" />
+            </span>
+          </div>
+
+          <div class="dash-heading">
+            <div class="dash-title-row">
+              <h1>لوحة الأداء الأكاديمي</h1>
+              <span class="topbar-uni-pill">
+                <img src="assets/logo-ghardaia.png" alt="" class="uni-logo-inline" aria-hidden="true" />
+                جامعة غرداية
+              </span>
+            </div>
+            <p class="dash-subtitle" id="dash-semester-subtitle">السداسي الأول · 2026 / 2027</p>
+          </div>
+        </div>
+
+        <div class="dash-topbar-actions">
+          <button type="button" class="btn btn-ghost btn-sm" data-action="open-pdf-modal" title="معاينة وتصدير تقرير PDF">
+            <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 2v6h6M12 18v-6m-3 3 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="btn-label-responsive">تصدير PDF</span>
+          </button>
+          <button type="button" class="btn btn-secondary btn-sm" data-action="export-json" title="تصدير نسخة احتياطية JSON">
+            <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="btn-label-responsive">JSON</span>
+          </button>
+          <button type="button" class="btn btn-primary btn-sm" data-action="open-add-module">
+            <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            <span>إضافة مقياس</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Demo Data Warning Banner (shown ONLY when optional sample data is loaded) -->
+      <div class="demo-banner" id="demo-banner" hidden>
+        <div class="demo-banner-content">
+          <span class="demo-banner-badge">بيانات تجريبية</span>
+          <p>أنت تعرض حالياً مقاييس تجريبية اختيارية للمعاينة فقط. يمكنك تعديلها بحرية أو حذفها والبدء ببياناتك الخاصة.</p>
+        </div>
+        <div class="demo-banner-actions">
+          <button type="button" class="btn btn-sm btn-ghost" data-action="keep-demo-as-own">اعتمادها كبياناتي</button>
+          <button type="button" class="btn btn-sm btn-danger-soft" data-action="clear-demo">حذف البيانات التجريبية</button>
+        </div>
+      </div>
+
+      <!-- Content Stream -->
+      <main class="dash-content">
+
+        <!-- ================================================================
+             SECTION 1: GPA HERO & PERFORMANCE STATS (لوحة الأداء)
+             ================================================================ -->
+        <section id="sec-overview" class="dash-section">
+          <div class="gpa-hero-card">
+            <div class="gpa-hero-pattern" aria-hidden="true"></div>
+
+            <div class="gpa-hero-main">
+              <div class="gpa-hero-badges">
+                <span class="gpa-status-badge" id="gpa-mode-badge">لا توجد مقاييس مكتملة بعد</span>
+                <span class="gpa-standing-badge" id="gpa-standing-badge">قيد الحساب</span>
+              </div>
+
+              <p class="gpa-hero-label">المعدل السداسي الحالي</p>
+
+              <div class="gpa-hero-number-row">
+                <strong class="gpa-hero-value" id="gpa-value">--.--</strong>
+                <span class="gpa-hero-scale">/ 20.00</span>
+              </div>
+
+              <p class="gpa-hero-desc" id="gpa-desc">
+                أضف مقاييسك الدراسية وأدخل علامات TD والامتحان لعرض معدلك السداسي بدقة منزلتين عشريتين.
+              </p>
+
+              <div class="gpa-hero-meta">
+                <div class="hero-meta-item">
+                  <span>المعاملات المحتسبة</span>
+                  <strong id="hero-completed-coeff">0</strong>
+                </div>
+                <div class="hero-meta-divider" aria-hidden="true"></div>
+                <div class="hero-meta-item">
+                  <span>إجمالي المعاملات</span>
+                  <strong id="hero-total-coeff">0</strong>
+                </div>
+                <div class="hero-meta-divider" aria-hidden="true"></div>
+                <div class="hero-meta-item">
+                  <span>المجموع المرجح</span>
+                  <strong id="hero-weighted-sum">0.00</strong>
+                </div>
+                <div class="hero-meta-divider" aria-hidden="true"></div>
+                <div class="hero-meta-item">
+                  <span>الفارق عن 10.00</span>
+                  <strong id="hero-gap">--</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Animated Circular Ring -->
+            <div class="gpa-ring-wrap" aria-label="نسبة المعدل من 20">
+              <svg class="gpa-ring-svg" viewBox="0 0 180 180">
+                <circle class="gpa-ring-track" cx="90" cy="90" r="76" />
+                <circle class="gpa-ring-progress" id="gpa-ring-circle" cx="90" cy="90" r="76" />
+              </svg>
+              <div class="gpa-ring-center">
+                <strong id="gpa-ring-pct">0%</strong>
+                <span>من العلامة الكاملة</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8 Balanced Editorial KPI Cards -->
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-label">عدد المقاييس</span>
+                <span class="kpi-icon">
+                  <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+                </span>
+              </div>
+              <strong class="kpi-value" id="kpi-total-modules">0</strong>
+              <span class="kpi-foot">مقياس مسجّل في هذا السداسي</span>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-label">مجموع المعاملات</span>
+                <span class="kpi-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+                </span>
+              </div>
+              <strong class="kpi-value" id="kpi-total-coeff">0</strong>
+              <span class="kpi-foot" id="kpi-coeff-foot">0 معامل محتسب حالياً</span>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-label">المقاييس المكتملة</span>
+                <span class="kpi-icon kpi-icon-olive">
+                  <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+                </span>
+              </div>
+              <strong class="kpi-value" id="kpi-completed-modules">0</strong>
+              <span class="kpi-foot" id="kpi-incomplete-foot">0 مقياس غير مكتمل</span>
+            </article>
+
+            <article class="kpi-card kpi-card-pass">
+              <div class="kpi-top">
+                <span class="kpi-label">المقاييس الناجحة</span>
+                <span class="kpi-icon kpi-icon-pass">
+                  <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <strong class="kpi-value" id="kpi-passing-modules">0</strong>
+              <span class="kpi-foot">معدل 10.00 / 20 أو أكثر</span>
+            </article>
+
+            <article class="kpi-card kpi-card-fail">
+              <div class="kpi-top">
+                <span class="kpi-label">غير الناجحة</span>
+                <span class="kpi-icon kpi-icon-fail">
+                  <svg viewBox="0 0 24 24"><path d="M12 9v4m0 4h.01" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <strong class="kpi-value" id="kpi-failing-modules">0</strong>
+              <span class="kpi-foot">معدل أقل من 10.00 / 20</span>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-label">التقدير العام</span>
+                <span class="kpi-icon kpi-icon-amber">
+                  <svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <strong class="kpi-value kpi-value-text" id="kpi-appreciation">قيد الحساب</strong>
+              <span class="kpi-foot" id="kpi-appreciation-foot">بانتظار إكمال العلامات</span>
+            </article>
+
+            <article class="kpi-card kpi-card-progress">
+              <div class="kpi-top">
+                <span class="kpi-label">نسبة التقدم في إدخال العلامات</span>
+                <strong class="kpi-progress-num" id="kpi-progress-pct">0%</strong>
+              </div>
+              <div class="kpi-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="kpi-progress-track">
+                <div class="kpi-progress-fill" id="kpi-progress-fill" style="width: 0%"></div>
+              </div>
+              <span class="kpi-foot" id="kpi-progress-foot">تم إدخال 0 من أصل 0 علامة (TD وامتحان)</span>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 2: MODULES MANAGEMENT TABLE (إدارة المقاييس والعلامات)
+             ================================================================ -->
+        <section id="sec-modules" class="dash-section">
+          <div class="section-panel">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">إدارة المقاييس والعلامات</h2>
+                <p class="panel-subtitle">يمكنك التعديل المباشر على المعامل وعلامات TD والامتحان داخل الجدول — تتحدث جميع الحسابات والرسوم تلقائياً.</p>
+              </div>
+              <div class="panel-header-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="btn-inline-demo" data-action="load-demo">
+                  تحميل بيانات تجريبية
+                </button>
+                <button type="button" class="btn btn-primary btn-sm" data-action="open-add-module">
+                  <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+                  إضافة مقياس
+                </button>
+              </div>
+            </div>
+
+            <!-- Table Toolbar -->
+            <div class="table-toolbar" id="table-toolbar">
+              <div class="search-field">
+                <svg viewBox="0 0 24 24" class="icon-sm search-icon" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+                <input type="search" id="search-modules" placeholder="ابحث عن مقياس..." aria-label="البحث عن مقياس" />
+              </div>
+
+              <div class="filter-pills" role="tablist" aria-label="تصفية المقاييس">
+                <button type="button" class="filter-pill active" data-filter="all">الكل</button>
+                <button type="button" class="filter-pill" data-filter="complete">مكتملة</button>
+                <button type="button" class="filter-pill" data-filter="incomplete">غير مكتملة</button>
+                <button type="button" class="filter-pill" data-filter="pass">ناجحة</button>
+                <button type="button" class="filter-pill" data-filter="fail">تحتاج تحسين</button>
+              </div>
+
+              <div class="sort-select-wrap">
+                <label for="sort-modules" class="sr-only">ترتيب المقاييس</label>
+                <select id="sort-modules" aria-label="ترتيب المقاييس">
+                  <option value="default">الترتيب الافتراضي</option>
+                  <option value="avg-desc">الأعلى معدلاً</option>
+                  <option value="avg-asc">الأدنى معدلاً</option>
+                  <option value="coeff-desc">الأعلى معاملاً</option>
+                  <option value="impact-desc">الأكثر نقاطاً مرجحة</option>
+                  <option value="name-asc">الاسم (أ - ي)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Desktop Table -->
+            <div class="table-scroll" id="modules-table-wrapper">
+              <table class="modules-table" aria-label="جدول المقاييس والعلامات">
+                <thead>
+                  <tr>
+                    <th class="col-index">#</th>
+                    <th class="col-name">اسم المقياس</th>
+                    <th class="col-coeff">المعامل</th>
+                    <th class="col-grade">الأعمال الموجهة <small>TD · 40%</small></th>
+                    <th class="col-grade">الامتحان <small>Exam · 60%</small></th>
+                    <th class="col-avg">معدل المقياس</th>
+                    <th class="col-weighted">المساهمة المرجحة</th>
+                    <th class="col-status">الحالة</th>
+                    <th class="col-actions">إجراءات</th>
+                  </tr>
+                </thead>
+                <tbody id="modules-tbody"></tbody>
+                <tfoot id="modules-tfoot" hidden>
+                  <tr>
+                    <td colspan="2" class="tfoot-label">الملخص العام للمقاييس المكتملة</td>
+                    <td class="tfoot-num" id="tfoot-coeff">0</td>
+                    <td colspan="2" class="tfoot-hint" id="tfoot-hint">لا تُحتسب المقاييس غير المكتملة ضمن المعدل المؤقت</td>
+                    <td class="tfoot-gpa" id="tfoot-gpa">--.--</td>
+                    <td class="tfoot-num" id="tfoot-weighted">0.00</td>
+                    <td colspan="2"></td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+
+            <!-- Mobile Cards Container -->
+            <div class="modules-mobile-list" id="modules-mobile-list"></div>
+
+            <!-- Empty State (no modules yet) -->
+            <div class="empty-state" id="modules-empty-state">
+              <div class="empty-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v6M9 10h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>لا توجد مقاييس مضافة بعد</h3>
+              <p>ابدأ بإضافة أول مقياس دراسي لك مع معامله وعلاماتك، أو قم بتحميل مثال تجريبي اختياري لاستكشاف جميع المزايا والرسوم البيانية فوراً.</p>
+              <div class="empty-state-actions">
+                <button type="button" class="btn btn-primary" data-action="open-add-module">
+                  <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+                  أضف أول مقياس
+                </button>
+                <button type="button" class="btn btn-secondary" data-action="load-demo">
+                  تحميل مثال تجريبي (قابل للحذف)
+                </button>
+              </div>
+            </div>
+
+            <!-- Filter No Results -->
+            <div class="empty-state empty-state-compact" id="modules-no-match" hidden>
+              <h3>لا توجد نتائج مطابقة للبحث أو التصفية</h3>
+              <p>جرّب تعديل عبارة البحث أو اختيار فئة أخرى.</p>
+              <button type="button" class="btn btn-ghost btn-sm" data-action="reset-filters">إعادة عرض جميع المقاييس</button>
+            </div>
+
+            <div class="table-footnote">
+              <span><strong>تنبيه هام:</strong> ترك علامة TD أو الامتحان فارغة لا يعني صفراً، بل يُعرض معدل المقياس كـ «غير مكتمل» حتى إدخال العلامتين. يدعم الإدخال الفاصلة العشرية (<code>12,5</code> أو <code>12.5</code>).</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 3: INTERACTIVE CHARTS (الرسوم البيانية)
+             ================================================================ -->
+        <section id="sec-charts" class="dash-section">
+          <div class="section-header-inline">
+            <div>
+              <h2 class="section-title-sm">الرسوم البيانية التفاعلية</h2>
+              <p class="section-subtitle-sm">تتحدث جميع المخططات لحظياً بمجرد تعديل أي علامة أو معامل.</p>
+            </div>
+          </div>
+
+          <div class="charts-grid">
+            <!-- Chart 1: Bar -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h3>معدل كل مقياس</h3>
+                  <p>مقارنة مباشرة بالمعدل المطلوب للنجاح (10/20)</p>
+                </div>
+                <span class="chart-tag">أعمدة</span>
+              </div>
+              <div class="chart-canvas-wrap" id="chart-bar-wrap" hidden>
+                <canvas id="chart-bar" aria-label="مخطط أعمدة لمعدلات المقاييس"></canvas>
+              </div>
+              <div class="chart-empty" id="chart-bar-empty">
+                <span class="chart-empty-dot" aria-hidden="true"></span>
+                <p>أضف مقاييسك لعرض مخطط المعدلات.</p>
+              </div>
+            </article>
+
+            <!-- Chart 2: Doughnut -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h3>توزيع حالة المقاييس</h3>
+                  <p>الناجحة مقارنة بغير الناجحة وغير المكتملة</p>
+                </div>
+                <span class="chart-tag">دائري</span>
+              </div>
+              <div class="doughnut-layout" id="chart-doughnut-wrap" hidden>
+                <div class="doughnut-canvas-box">
+                  <canvas id="chart-doughnut" aria-label="مخطط دائري لتوزيع المقاييس الناجحة وغير الناجحة"></canvas>
+                </div>
+                <div class="chart-legend" id="chart-doughnut-legend"></div>
+              </div>
+              <div class="chart-empty" id="chart-doughnut-empty">
+                <span class="chart-empty-dot" aria-hidden="true"></span>
+                <p>أضف مقاييسك لعرض توزيع النجاح والرسوب.</p>
+              </div>
+            </article>
+
+            <!-- Chart 3: Line/Area -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h3>منحنى المستوى الأكاديمي</h3>
+                  <p>تذبذب الأداء عبر المقاييس مقابل معدلك السداسي</p>
+                </div>
+                <span class="chart-tag">منحنى</span>
+              </div>
+              <div class="chart-canvas-wrap" id="chart-line-wrap" hidden>
+                <canvas id="chart-line" aria-label="منحنى مستوى الطالب عبر جميع المقاييس"></canvas>
+              </div>
+              <div class="chart-empty" id="chart-line-empty">
+                <span class="chart-empty-dot" aria-hidden="true"></span>
+                <p>أدخل علامات مقاييسك لرسم منحنى المستوى الأكاديمي.</p>
+              </div>
+            </article>
+
+            <!-- Chart 4: Coefficients & Impact -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h3>توزيع المعاملات ومدى التأثير</h3>
+                  <p>ثقل كل مقياس في المعدل السداسي</p>
+                </div>
+                <div class="segmented-control" role="tablist" aria-label="نوع عرض التأثير">
+                  <button type="button" class="seg-btn active" data-impact-mode="coeff">المعاملات %</button>
+                  <button type="button" class="seg-btn" data-impact-mode="weighted">النقاط المرجحة</button>
+                </div>
+              </div>
+              <div class="chart-canvas-wrap" id="chart-impact-wrap" hidden>
+                <canvas id="chart-impact" aria-label="مخطط توزيع المعاملات وتأثير كل مقياس"></canvas>
+              </div>
+              <div class="chart-empty" id="chart-impact-empty">
+                <span class="chart-empty-dot" aria-hidden="true"></span>
+                <p>أضف مقاييسك لعرض توزيع المعاملات وتأثيرها.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 4: SMART STRENGTHS, WEAKNESSES & TIPS (التحليل والتوصيات)
+             ================================================================ -->
+        <section id="sec-analysis" class="dash-section">
+          <div class="section-header-inline">
+            <div>
+              <h2 class="section-title-sm">تحليل نقاط القوة والضعف</h2>
+              <p class="section-subtitle-sm">قراءة ذكية تلقائية لمستواك، ترتيب المقاييس، وأبرز التوصيات العملية.</p>
+            </div>
+          </div>
+
+          <!-- Best / Weakest Spotlight Pair -->
+          <div class="spotlight-grid">
+            <article class="spotlight-card spotlight-best" id="spotlight-best">
+              <div class="spotlight-head">
+                <span class="spotlight-badge">أفضل مقياس</span>
+                <span class="spotlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6m12 5h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.7V17c0 .6-.5 1-1 1.2C7.8 18.8 7 20.3 7 22m7-7.3V17c0 .6.5 1 1 1.2 1.2.6 2 2.1 2 3.8M18 2H6v7a6 6 0 0 0 12 0V2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </div>
+              <div id="spotlight-best-body" class="spotlight-body">
+                <h3>بانتظار النتائج</h3>
+                <p>أكمل إدخال علامات مقياس واحد على الأقل لإبراز نقطة قوتك الأساسية.</p>
+              </div>
+            </article>
+
+            <article class="spotlight-card spotlight-weak" id="spotlight-weak">
+              <div class="spotlight-head">
+                <span class="spotlight-badge">أضعف مقياس يحتاج تحسيناً</span>
+                <span class="spotlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4m0 4h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </span>
+              </div>
+              <div id="spotlight-weak-body" class="spotlight-body">
+                <h3>بانتظار المقارنة</h3>
+                <p>سيظهر هنا المقياس الذي يحتاج إلى أكبر قدر من التركيز بناءً على معدله ومعامله.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- 3 Categorized Lists -->
+          <div class="analysis-lists-grid">
+            <article class="analysis-list-card">
+              <div class="analysis-list-head">
+                <h3>المقاييس الناجحة</h3>
+                <span class="count-chip count-chip-pass" id="list-pass-count">0</span>
+              </div>
+              <ul class="mini-module-list" id="list-passing-modules"></ul>
+            </article>
+
+            <article class="analysis-list-card">
+              <div class="analysis-list-head">
+                <h3>تحتاج إلى تحسين</h3>
+                <span class="count-chip count-chip-fail" id="list-fail-count">0</span>
+              </div>
+              <ul class="mini-module-list" id="list-failing-modules"></ul>
+            </article>
+
+            <article class="analysis-list-card">
+              <div class="analysis-list-head">
+                <h3>الأعلى معاملاً وتأثيراً</h3>
+                <span class="count-chip count-chip-olive" id="list-impact-count">0</span>
+              </div>
+              <ul class="mini-module-list" id="list-impact-modules"></ul>
+            </article>
+          </div>
+
+          <!-- Ranked Leaderboard + Smart Study Tips -->
+          <div class="analysis-bottom-grid">
+            <article class="section-panel panel-compact">
+              <div class="panel-header-compact">
+                <h3>ترتيب المقاييس من الأعلى إلى الأدنى</h3>
+                <span class="chart-tag">الترتيب الكلي</span>
+              </div>
+              <ol class="ranking-list" id="ranking-list"></ol>
+            </article>
+
+            <article class="section-panel panel-compact recommendations-panel">
+              <div class="panel-header-compact">
+                <h3>توصيات دراسية ذكية</h3>
+                <span class="chart-tag chart-tag-olive">مخصّصة لك</span>
+              </div>
+              <div class="recommendations-list" id="recommendations-list"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 5: TARGET EXAM SIMULATOR (محاكي الهدف)
+             ================================================================ -->
+        <section id="sec-simulator" class="dash-section">
+          <div class="simulator-card">
+            <div class="simulator-intro">
+              <span class="section-kicker section-kicker-olive">أداة مساعدة للتخطيط</span>
+              <h2>كم أحتاج في الامتحان لتحقيق هدفي؟</h2>
+              <p>اختر مقياساً وحدّد المعدل الذي تطمح إليه، ليحسب لك النظام فوراً العلامة اللازمة في الامتحان (60%) بناءً على علامة TD الحالية (40%).</p>
+            </div>
+
+            <div class="simulator-controls">
+              <div class="form-group">
+                <label for="sim-module-select">المقياس</label>
+                <select id="sim-module-select">
+                  <option value="">اختر مقياساً...</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="sim-td-input">علامة TD الحالية (من 20)</label>
+                <input type="text" inputmode="decimal" id="sim-td-input" placeholder="مثال: 12.5" />
+              </div>
+
+              <div class="form-group">
+                <label for="sim-target-range">
+                  المعدل المستهدف: <strong id="sim-target-display">10.00</strong> / 20
+                </label>
+                <input type="range" id="sim-target-range" min="1" max="20" step="0.25" value="10" class="range-slider" />
+                <div class="range-quick-btns">
+                  <button type="button" class="quick-target-btn" data-target="10">النجاح (10)</button>
+                  <button type="button" class="quick-target-btn" data-target="12">جيد (12)</button>
+                  <button type="button" class="quick-target-btn" data-target="14">جيد جداً (14)</button>
+                  <button type="button" class="quick-target-btn" data-target="16">ممتاز (16)</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="simulator-result" id="simulator-result">
+              <span class="sim-result-label">العلامة المطلوبة في الامتحان</span>
+              <strong class="sim-result-value" id="sim-result-value">--.--</strong>
+              <p class="sim-result-note" id="sim-result-note">أدخل علامة TD أو اختر مقياساً لعرض النتيجة فوراً.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 6: DATA MANAGEMENT & EXPORTS (البيانات والتقارير)
+             ================================================================ -->
+        <section id="sec-data" class="dash-section">
+          <div class="section-header-inline">
+            <div>
+              <h2 class="section-title-sm">إدارة البيانات والتقارير</h2>
+              <p class="section-subtitle-sm">تحكم كامل في بياناتك المحفوظة محلياً مع خيارات النسخ الاحتياطي والتصدير الرسمي.</p>
+            </div>
+          </div>
+
+          <div class="data-cards-grid">
+            <article class="data-card">
+              <div class="data-card-icon">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 20a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>معلومات الطالب</h3>
+              <p>أضف اسمك وتخصصك والسداسي والسنة الجامعية لتظهر بشكل أنيق في ترويسة تقرير PDF.</p>
+              <button type="button" class="btn btn-secondary btn-sm btn-block" data-action="open-profile-modal">تعديل المعلومات</button>
+            </article>
+
+            <article class="data-card">
+              <div class="data-card-icon data-card-icon-forest">
+                <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 2v6h6M8 13h8M8 17h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3>تقرير PDF رسمي</h3>
+              <p>اعرض معاينة جاهزة للطباعة أو الحفظ كملف PDF تتضمن شعار جامعة غرداية، الجدول، والتحليل.</p>
+              <button type="button" class="btn btn-primary btn-sm btn-block" data-action="open-pdf-modal">معاينة وتصدير PDF</button>
+            </article>
+
+            <article class="data-card">
+              <div class="data-card-icon">
+                <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>تصدير واستيراد JSON</h3>
+              <p>احتفظ بنسخة احتياطية من مقاييسك لنقلها إلى هاتفك أو حاسوبك الآخر بسهولة وأمان.</p>
+              <div class="data-card-btn-row">
+                <button type="button" class="btn btn-secondary btn-sm" data-action="export-json">تصدير</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-action="trigger-import">استيراد</button>
+                <input type="file" id="import-json-input" accept=".json,application/json" hidden />
+              </div>
+            </article>
+
+            <article class="data-card data-card-danger">
+              <div class="data-card-icon data-card-icon-danger">
+                <svg viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6h14z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>إعادة الضبط أو المثال</h3>
+              <p>جرّب المنصة بمقاييس اقتصادية اختيارية، أو امسح جميع البيانات المحفوظة بعد التأكيد.</p>
+              <div class="data-card-btn-row">
+                <button type="button" class="btn btn-secondary btn-sm" data-action="load-demo">مثال تجريبي</button>
+                <button type="button" class="btn btn-danger-soft btn-sm" data-action="open-reset-modal">إعادة ضبط</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Dashboard Footer -->
+      <footer class="dash-footer">
+        <div class="dash-footer-brand">
+          <span class="logo-medallion logo-medallion-xs">
+            <img src="assets/logo-ghardaia.png" alt="شعار جامعة غرداية" class="uni-logo" />
+          </span>
+          <span><strong>GHU Student</strong> · جامعة غرداية</span>
+        </div>
+
+        <div class="dash-footer-author">
+          <span>© 2026 <strong>كل الحقوق محفوظة لدى مصطفى ريغي</strong></span>
+          <a href="https://www.instagram.com/righi_001?lqvp=aDBteWdqOGx0MzB1" target="_blank" rel="noopener noreferrer" class="footer-ig-link footer-ig-link-sm" aria-label="حساب إنستغرام مصطفى ريغي">
+            <svg viewBox="0 0 24 24" class="icon-xs" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+            <span dir="ltr">@righi_001</span>
+          </a>
+        </div>
+
+        <p class="dash-footer-note">جميع البيانات محفوظة محلياً في متصفحك (LocalStorage) · الحسابات إرشادية ولا تعوّض الكشف الرسمي.</p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODALS
+       ======================================================================== -->
+
+  <!-- Modal: Add / Edit Module -->
+  <div class="modal-overlay" id="modal-module" role="dialog" aria-modal="true" aria-labelledby="modal-module-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-module-title">إضافة مقياس جديد</h2>
+        <button type="button" class="icon-btn" data-action="close-modal" data-target="modal-module" aria-label="إغلاق">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <form id="form-module" novalidate>
+        <input type="hidden" id="mod-id" />
+        <div class="form-group">
+          <label for="mod-name">اسم المقياس <span class="req">*</span></label>
+          <input type="text" id="mod-name" maxlength="80" placeholder="مثال: الاقتصاد النقدي" required />
+          <small class="field-error" id="err-mod-name"></small>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group">
+            <label for="mod-coeff">المعامل <span class="req">*</span></label>
+            <input type="text" inputmode="decimal" id="mod-coeff" placeholder="2" value="1" required />
+            <small class="field-error" id="err-mod-coeff"></small>
+          </div>
+          <div class="form-group">
+            <label for="mod-td">علامة TD (40%)</label>
+            <input type="text" inputmode="decimal" id="mod-td" placeholder="0 - 20 (اختياري)" />
+            <small class="field-error" id="err-mod-td"></small>
+          </div>
+          <div class="form-group">
+            <label for="mod-exam">علامة الامتحان (60%)</label>
+            <input type="text" inputmode="decimal" id="mod-exam" placeholder="0 - 20 (اختياري)" />
+            <small class="field-error" id="err-mod-exam"></small>
+          </div>
+        </div>
+
+        <div class="modal-live-preview" id="modal-live-preview">
+          <span>المعدل المتوقع للمقياس:</span>
+          <strong id="modal-preview-avg">غير مكتمل</strong>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-action="close-modal" data-target="modal-module">إلغاء</button>
+          <button type="submit" class="btn btn-primary" id="modal-module-submit">حفظ المقياس</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Student Profile -->
+  <div class="modal-overlay" id="modal-profile" role="dialog" aria-modal="true" aria-labelledby="modal-profile-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-profile-title">معلومات الطالب (اختيارية للتقرير)</h2>
+        <button type="button" class="icon-btn" data-action="close-modal" data-target="modal-profile" aria-label="إغلاق">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <form id="form-profile" novalidate>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="prof-name">الاسم الكامل</label>
+            <input type="text" id="prof-name" maxlength="80" placeholder="مثال: محمد بن أحمد" />
+          </div>
+          <div class="form-group">
+            <label for="prof-reg">رقم التسجيل</label>
+            <input type="text" id="prof-reg" maxlength="40" placeholder="اختياري" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="prof-faculty">الكلية</label>
+          <input type="text" id="prof-faculty" maxlength="100" placeholder="مثال: كلية العلوم الاقتصادية والتجارية وعلوم التسيير" />
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="prof-specialty">التخصص</label>
+            <input type="text" id="prof-specialty" maxlength="80" placeholder="مثال: علوم اقتصادية" />
+          </div>
+          <div class="form-group">
+            <label for="prof-level">السنة / الطور</label>
+            <input type="text" id="prof-level" maxlength="60" placeholder="مثال: السنة الثانية ليسانس" />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="prof-semester">السداسي</label>
+            <select id="prof-semester">
+              <option value="السداسي الأول">السداسي الأول</option>
+              <option value="السداسي الثاني">السداسي الثاني</option>
+              <option value="السداسي الثالث">السداسي الثالث</option>
+              <option value="السداسي الرابع">السداسي الرابع</option>
+              <option value="السداسي الخامس">السداسي الخامس</option>
+              <option value="السداسي السادس">السداسي السادس</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="prof-year">السنة الجامعية</label>
+            <input type="text" id="prof-year" maxlength="30" placeholder="2026 / 2027" />
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-action="close-modal" data-target="modal-profile">إلغاء</button>
+          <button type="submit" class="btn btn-primary">حفظ المعلومات</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Reset Confirmation -->
+  <div class="modal-overlay" id="modal-reset" role="dialog" aria-modal="true" aria-labelledby="modal-reset-title" hidden>
+    <div class="modal-card modal-card-sm">
+      <div class="modal-head">
+        <h2 id="modal-reset-title">تأكيد إعادة الضبط</h2>
+        <button type="button" class="icon-btn" data-action="close-modal" data-target="modal-reset" aria-label="إغلاق">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <p class="modal-confirm-text">
+        هل أنت متأكد من رغبتك في حذف <strong>جميع المقاييس والعلامات المحفوظة</strong> وإعادة ضبط التطبيق؟ لا يمكن التراجع عن هذه العملية ما لم تكن قد صدّرت نسخة JSON احتياطية.
+      </p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-action="close-modal" data-target="modal-reset">إلغاء</button>
+        <button type="button" class="btn btn-danger" data-action="confirm-reset">نعم، احذف جميع البيانات</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Delete Single Module Confirmation -->
+  <div class="modal-overlay" id="modal-delete-mod" role="dialog" aria-modal="true" aria-labelledby="modal-delete-title" hidden>
+    <div class="modal-card modal-card-sm">
+      <div class="modal-head">
+        <h2 id="modal-delete-title">حذف المقياس</h2>
+        <button type="button" class="icon-btn" data-action="close-modal" data-target="modal-delete-mod" aria-label="إغلاق">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <p class="modal-confirm-text">
+        هل تريد حذف مقياس <strong id="delete-mod-name-label"></strong>؟ سيتم تحديث المعدل السداسي والرسوم البيانية مباشرة.
+      </p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-action="close-modal" data-target="modal-delete-mod">إلغاء</button>
+        <button type="button" class="btn btn-danger" data-action="confirm-delete-mod">حذف المقياس</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: PDF Report Preview & Native Vector Print -->
+  <div class="modal-overlay modal-overlay-wide" id="modal-pdf" role="dialog" aria-modal="true" aria-labelledby="modal-pdf-title" hidden>
+    <div class="modal-card modal-card-pdf">
+      <div class="modal-head modal-pdf-toolbar">
+        <div>
+          <h2 id="modal-pdf-title">معاينة تقرير المعدل السداسي (PDF)</h2>
+          <p class="modal-sub">اختر «حفظ بتنسيق PDF» من نافذة الطباعة للحصول على نسخة عربية واضحة وعالية الدقة.</p>
+        </div>
+        <div class="modal-pdf-toolbar-actions">
+          <button type="button" class="btn btn-primary btn-sm" data-action="print-pdf">
+            <svg viewBox="0 0 24 24" class="icon-sm" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><rect x="6" y="14" width="12" height="8" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            طباعة / حفظ كـ PDF
+          </button>
+          <button type="button" class="icon-btn" data-action="close-modal" data-target="modal-pdf" aria-label="إغلاق">
+            <svg viewBox="0 0 24 24" class="icon"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="pdf-preview-scroll">
+        <div id="pdf-preview-container" class="print-sheet"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dedicated Print Root (rendered identically during window.print()) -->
+  <div id="print-root" class="print-root" aria-hidden="true"></div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Libraries & App Scripts (classic order so file:/// opening works directly too!) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/calculations.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
