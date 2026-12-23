@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "GHU Student — جامعة غرداية",
+  "short_name": "GHU Student",
+  "description": "منصة جامعية متكاملة لطلبة جامعة غرداية لحساب معدلات السداسيين S1 وS2 والمعدل السنوي وتحليل الأداء الدراسي.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF8F3",
+  "theme_color": "#1E2F26",
+  "categories": ["education", "utilities"],
+  "icons": [
+    {
+      "src": "assets/logo-ghardaia.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
